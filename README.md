@@ -12,6 +12,7 @@ Software developer and founder of [Krotesq](https://github.com/krotesq). I like 
 - [chwarizmi](https://github.com/aaronlyy/chwarizmi): Interactive algorithm visualizing/benchmarking
 - [ventus](https://github.com/aaronlyy/ventus): Google dorking query builder and cli
 - [smonify](https://github.com/aaronlyy/smonify): Self-hostable link shortening service
+- [smonify](https://github.com/aaronlyy/lunz): Hidden screensharing tool
 
 ### What I build with
 
